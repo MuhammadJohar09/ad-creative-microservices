@@ -47,3 +47,4 @@ async def health_check():
  
 @app.get("/") 
 async def root(): 
+    return {"message": "Analysis Service is running"} 
